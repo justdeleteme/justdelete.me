@@ -5156,6 +5156,16 @@
     },
 
     {
+        "name": "UpSkill Community",
+        "url": "https://www.upskillcommunity.net/settings#your-data",
+        "difficulty": "easy",
+        "notes": "Go to Settings > Your Data (GDPR) and click 'Delete my account', then tick the confirmation box. Deletion is permanent and cannot be undone. Payment records required for tax and accounting may be kept in anonymized form. You can download a copy of your data first from the same page.",
+        "domains": [
+            "upskillcommunity.net"
+        ]
+    },
+
+    {
         "name": "UPS",
         "url": "https://www.ups.com/myups/deletereg",
         "difficulty": "easy",
